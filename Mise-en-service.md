@@ -60,3 +60,9 @@ Device : normalement /dev/serial/by-id/usb-enocean
 Z-wave : Setup>Hardware>Z-wave>Setup>Node management>Include node
 
 EnOcean : Setup>Devices repérer avec les id et réponses
+
+### Scenarios
+
+- Scenario 1
+
+![Script](img/Scenario1.png)
