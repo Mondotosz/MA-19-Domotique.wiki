@@ -8,10 +8,10 @@ Europe/Zurich
 
 ### Configuration réseau
 
-- IP : 10.229.40.193
-- DNS1 : 10.229.28.22
-- DNS2 : 10.229.28.2
-- GATEWAY : 10.229.32.1
+-   IP : 10.229.40.193
+-   DNS1 : 10.229.28.22
+-   DNS2 : 10.229.28.2
+-   GATEWAY : 10.229.32.1
 
 ### Activation du ssh
 
@@ -44,6 +44,7 @@ port http : 8080
 port https : 443
 
 ### Installation des controllers
+
 sous Setup>Hardware
 
 Ajouter un appareil Open Zwave usb pour une gateway Zwave
@@ -56,4 +57,6 @@ Device : normalement /dev/serial/by-id/usb-enocean
 
 ### Appairage des appareils
 
+Z-wave : Setup>Hardware>Z-wave>Setup>Node management>Include node
 
+EnOcean : Setup>Devices repérer avec les id et réponses
