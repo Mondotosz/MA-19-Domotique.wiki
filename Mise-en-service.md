@@ -63,6 +63,10 @@ EnOcean : Setup>Devices repérer avec les id et réponses
 
 ### Scenarios
 
-- Scenario 1
+-   Scenario 1
 
 ![Script](img/Scenario1.png)
+
+-   Scenario 4
+
+![Script](img/Scenario4.png)
