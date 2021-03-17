@@ -43,9 +43,17 @@ sudo reboot
 port http : 8080
 port https : 443
 
-### Installation d'un controller
+### Installation des controllers
 sous Setup>Hardware
 
 Ajouter un appareil Open Zwave usb pour une gateway Zwave
 
-Normalement sous /dev/amc0
+Device : normalement /dev/acmX (X=[0-9])
+
+Ajouter une appareil EnOcean USB (ESP3)
+
+Device : normalement /dev/serial/by-id/usb-enocean
+
+### Appairage des appareils
+
+
