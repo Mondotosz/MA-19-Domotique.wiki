@@ -61,12 +61,90 @@ Z-wave : Setup>Hardware>Z-wave>Setup>Node management>Include node
 
 EnOcean : Setup>Devices repérer avec les id et réponses
 
-### Scenarios
+## Scenarios
 
--   Scenario 1
+### Scenario 1 ✅
+
+Si le smart switch détecte une puissance consommée supérieure à 0.5W et qu’il est entre 6h00 et
+12h00, alors le smart switch se désactive après 10 secondes
 
 ![Script](img/Scenario1.png)
 
--   Scenario 4
+### Scenario 2
+
+Lorsqu’une personne entre dans l’appartement en se servant du lecteur de badge, la lampe du salon
+s’allume. (A créer en tant que « Scène »)
+
+### Scenario 3 : Télécommande
+
+1. Le bouton « rond plein » de la télécommande allume la lumière de la chambre au maximum
+   et en blanc.
+2. Le bouton « rond vide » de la télécommande éteint la lumière de la chambre
+3. Le bouton « + » de la télécommande allume la lumière de la chambre en vert à 10% de
+   luminosité
+4. Le bouton « - » de la télécommande allume la lumière de la chambre en bleu à 75% de
+   luminosité
+
+(A créer en tant que « Scène »)
+
+### Scenario 4 ✅
+
+La partie gauche de l’interrupteur commande la lumière de la cuisine (allumer et éteindre)
+La partie droite de l’interrupteur commande la lumière du salon (allumer et éteindre)
+(A créer à partir d’un événement uniquement)
 
 ![Script](img/Scenario4.png)
+
+### Scenario 5
+
+Lorsque la personne utilise le lecteur de badge et quitte l’appartement, toutes les lumières de
+l’appartement s’éteignent.
+
+A créer à l’aide d’une scène. Il ne doit y avoir que 2 activations et non 3 pour éteindre toutes les
+lumières.
+
+### Scenario 6
+
+Si la luminosité baisse suffisamment, que quelqu’un est dans l’appartement et que l’heure courante
+est supérieure au crépuscule ou supérieure à 20h00, leslumières du salon et de la cuisine s’allument.
+
+En revanche, toujours dans le cas où une personne est présente dans l’appartement, si la luminosité
+est bonne (seuil à estimer) et que l’heure courante se situe entre l’aube et le crépuscule, alors les
+lampe du salon et de la cuisine s’éteignent
+
+(A créer en tant qu’événement)
+
+### Scenario 7
+
+Si le détecteur d’ouverture détecte une ouverture du balcon alors que personne n’est dans
+l’appartement, l’ampoule de la chambre s’allume en rouge.
+
+Ce scénario est à créer en utilisant un événement et une scène
+
+### Scenario 8
+
+Lorsque la température du capteur de température (Fibaro) monte au-dessus de 25° C, le Smart
+Switch (6) s’allume automatiquement et met ainsi marche le ventilateur. Lorsque la température
+redescend en dessous de 25°C, le ventilateur s’éteint. L’écart entre le moment où la température
+franchit le seuil (25°C) et le moment ou le ventilateur change d’état doit être au maximum de 30
+secondes.
+
+(A créer en tant qu’événement)
+
+### Scenario 9
+
+Mettre en place un scénario de votre choix qui utilise deux capteurs et un actionneur.
+
+### Scenario 10
+
+Mettre en place un scénario de votre choix qui utilise deux capteurs et un actionneur.
+
+### Scenario X
+
+Mettre en place le nouveau relais …
+
+Lorsque le bouton de la sonnette est activé, la caméra filme la personne devant la porte
+
+… envoi d’email avec la photo de la personne en attaché
+
+.. déconnecter le transfo et reliez le Bouton carillon (B) à l’entrée AlarmeIN de la caméra
