@@ -114,12 +114,15 @@ lampe du salon et de la cuisine s’éteignent
 
 (A créer en tant qu’événement)
 
-### Scenario 7
+### Scenario 7 ✅
 
 Si le détecteur d’ouverture détecte une ouverture du balcon alors que personne n’est dans
 l’appartement, l’ampoule de la chambre s’allume en rouge.
 
 Ce scénario est à créer en utilisant un événement et une scène
+
+![Scenario](img/scenario7.png)
+![Script](img/scenario7-code.png)
 
 ### Scenario 8
 
