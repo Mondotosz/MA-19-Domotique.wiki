@@ -150,6 +150,8 @@ franchit le seuil (25°C) et le moment ou le ventilateur change d’état doit �
 secondes.
 
 (A créer en tant qu’événement)
+![Script](img/scenario8-code.png)
+
 
 ### Scenario 9
 
