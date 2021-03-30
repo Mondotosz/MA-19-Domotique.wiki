@@ -61,6 +61,14 @@ Z-wave : Setup>Hardware>Z-wave>Setup>Node management>Include node
 
 EnOcean : Setup>Devices repérer avec les id et réponses
 
+### Recuperation du mot de passe de sécurité
+
+```ps1
+$res = Invoke-WebRequest -Method GET "http://10.229.40.193:8080/json.htm?type=settings" -UseBasicParsing
+echo $res.Content
+```
+SecPassword : d41d8cd98f00b204e9800998ecf8427e
+
 ## Scenarios
 
 ### Scenario 1 ✅
@@ -70,7 +78,7 @@ Si le smart switch détecte une puissance consommée supérieure à 0.5W et qu�
 
 ![Script](img/Scenario1.png)
 
-### Scenario 2
+### Scenario 2 ✅
 
 Lorsqu’une personne entre dans l’appartement en se servant du lecteur de badge, la lampe du salon
 s’allume. (A créer en tant que « Scène »)
@@ -95,7 +103,7 @@ La partie droite de l’interrupteur commande la lumière du salon (allumer et �
 
 ![Script](img/Scenario4.png)
 
-### Scenario 5
+### Scenario 5 ✅
 
 Lorsque la personne utilise le lecteur de badge et quitte l’appartement, toutes les lumières de
 l’appartement s’éteignent.
