@@ -83,6 +83,9 @@ Si le smart switch détecte une puissance consommée supérieure à 0.5W et qu�
 Lorsqu’une personne entre dans l’appartement en se servant du lecteur de badge, la lampe du salon
 s’allume. (A créer en tant que « Scène »)
 
+![Script](img/Scenario2.png)
+
+
 ### Scenario 3 : Télécommande
 
 1. Le bouton « rond plein » de la télécommande allume la lumière de la chambre au maximum
@@ -111,6 +114,9 @@ l’appartement s’éteignent.
 A créer à l’aide d’une scène. Il ne doit y avoir que 2 activations et non 3 pour éteindre toutes les
 lumières.
 
+![Script](img/Scenario5.png)
+
+
 ### Scenario 6
 
 Si la luminosité baisse suffisamment, que quelqu’un est dans l’appartement et que l’heure courante
@@ -121,6 +127,9 @@ est bonne (seuil à estimer) et que l’heure courante se situe entre l’aube e
 lampe du salon et de la cuisine s’éteignent
 
 (A créer en tant qu’événement)
+
+![Script](img/Scenario6-code.png)
+
 
 ### Scenario 7 ✅
 
