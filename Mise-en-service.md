@@ -86,15 +86,26 @@ s’allume. (A créer en tant que « Scène »)
 
 ![Script](img/scenario2.png)
 
-### Scenario 3 : Télécommande
+### Scenario 3 : Télécommande ✅
 
 1. Le bouton « rond plein » de la télécommande allume la lumière de la chambre au maximum
    et en blanc.
+
+![Plein](img/scenario3plein.png)
+
 2. Le bouton « rond vide » de la télécommande éteint la lumière de la chambre
+
+![Plein](img/scenario3vide.png)
+
 3. Le bouton « + » de la télécommande allume la lumière de la chambre en vert à 10% de
    luminosité
+
+![Plein](img/scenario3plus.png)
+
 4. Le bouton « - » de la télécommande allume la lumière de la chambre en bleu à 75% de
    luminosité
+
+![Plein](img/scenario3moins.png)
 
 (A créer en tant que « Scène »)
 
