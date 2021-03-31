@@ -117,7 +117,7 @@ lumières.
 ![Script](img/scenario5.png)
 
 
-### Scenario 6
+### Scenario 6 ✅
 
 Si la luminosité baisse suffisamment, que quelqu’un est dans l’appartement et que l’heure courante
 est supérieure au crépuscule ou supérieure à 20h00, leslumières du salon et de la cuisine s’allument.
@@ -141,7 +141,7 @@ Ce scénario est à créer en utilisant un événement et une scène
 ![Scenario](img/scenario7.png)
 ![Script](img/scenario7-code.png)
 
-### Scenario 8
+### Scenario 8 ✅
 
 Lorsque la température du capteur de température (Fibaro) monte au-dessus de 25° C, le Smart
 Switch (6) s’allume automatiquement et met ainsi marche le ventilateur. Lorsque la température
