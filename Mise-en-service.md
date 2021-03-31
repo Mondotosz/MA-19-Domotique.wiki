@@ -149,14 +149,14 @@ secondes.
 
 (A créer en tant qu’événement)
 
-![Script](img/Scenario8.png)
+![Script](img/scenario8.png)
 
 ### Scenario 9
 
 Mettre en place un scénario de votre choix qui utilise deux capteurs et un actionneur.
 
-![Script](img/Scenario9-code.png)
-![Scene](img/Scenario9-scene.png)
+![Script](img/scenario9-code.png)
+![Scene](img/scenario9-scene.png)
 
 ### Scenario 10
 
