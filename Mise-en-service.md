@@ -67,6 +67,7 @@ EnOcean : Setup>Devices repérer avec les id et réponses
 $res = Invoke-WebRequest -Method GET "http://10.229.40.193:8080/json.htm?type=settings" -UseBasicParsing
 echo $res.Content
 ```
+
 SecPassword : d41d8cd98f00b204e9800998ecf8427e
 
 ## Scenarios
@@ -84,7 +85,6 @@ Lorsqu’une personne entre dans l’appartement en se servant du lecteur de bad
 s’allume. (A créer en tant que « Scène »)
 
 ![Script](img/scenario2.png)
-
 
 ### Scenario 3 : Télécommande
 
@@ -116,7 +116,6 @@ lumières.
 
 ![Script](img/scenario5.png)
 
-
 ### Scenario 6 ✅
 
 Si la luminosité baisse suffisamment, que quelqu’un est dans l’appartement et que l’heure courante
@@ -129,7 +128,6 @@ lampe du salon et de la cuisine s’éteignent
 (A créer en tant qu’événement)
 
 ![Script](img/scenario6-code.png)
-
 
 ### Scenario 7 ✅
 
@@ -150,12 +148,15 @@ franchit le seuil (25°C) et le moment ou le ventilateur change d’état doit �
 secondes.
 
 (A créer en tant qu’événement)
-![Script](img/Scenario8-code.png)
 
+![Script](img/Scenario8.png)
 
 ### Scenario 9
 
 Mettre en place un scénario de votre choix qui utilise deux capteurs et un actionneur.
+
+![Script](img/Scenario9-code.png)
+![Scene](img/Scenario9-scene.png)
 
 ### Scenario 10
 
